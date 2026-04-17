@@ -21,6 +21,6 @@ age = int(input("Enter your age:"))
 height = int(input("Enter your height(cm):"))
 weight = int(input("Enter your weight(kg):"))
 gender = int(input("Enter your gender:"))
-new_calories = model.predict([[age, 190, 85, 0]])
+new_calories = model.predict([[age, height, weight, gender]])
 print("Predicted calories = ", new_calories)
 
